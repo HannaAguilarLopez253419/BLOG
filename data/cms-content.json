@@ -7,6 +7,42 @@
   },
   "publications": [
     {
+      "id": "doc-e404d1e4859b",
+      "slug": "kotlin",
+      "title": "Kotlin",
+      "summary": "el dia de hoy se hablara hacerca de kotlin",
+      "canvas_blocks": [
+        {
+          "block_id": null,
+          "block_type": "HEADING",
+          "order_index": 0,
+          "content_payload": {
+            "level": 2,
+            "text": "Qué vas a lograr"
+          },
+          "style_config": null
+        },
+        {
+          "block_id": null,
+          "block_type": "PARAGRAPH",
+          "order_index": 1,
+          "content_payload": {
+            "text": "aprenderas todo acerca de kotlin y las herramientas que necesitas para poder realizar cualquier otra cosa"
+          },
+          "style_config": null
+        }
+      ],
+      "metadata_values": {
+        "theme": "solar",
+        "toc": true,
+        "author": "hann",
+        "category": "android",
+        "cover_image": "",
+        "tags": []
+      },
+      "published_at": "2026-12-02T23:17:39.586995+00:00"
+    },
+    {
       "id": "doc-3e25b2aaa1fe",
       "slug": "bienvenidoss",
       "title": "Bienvenidoss",
