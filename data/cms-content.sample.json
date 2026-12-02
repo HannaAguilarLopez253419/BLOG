@@ -1,0 +1,77 @@
+{
+  "site": {
+    "slug": "mi-blog",
+    "name": "Mi Blog",
+    "site_type": "DEV_BLOG",
+    "pages_url": "https://hannaaguilarlopez253419.github.io/mi-blog/"
+  },
+  "publications": [
+    {
+      "id": "doc-sample-1",
+      "slug": "arquitectura-headless-con-fastapi",
+      "title": "Arquitectura Headless con FastAPI y GitHub Pages",
+      "summary": "Cómo separar la edición de contenido, la compilación estática y la analítica sin depender de un servidor monolítico.",
+      "published_at": "2026-11-28T18:00:00Z",
+      "metadata_values": { "category": "Arquitectura", "author": "Hanna Aguilar" },
+      "canvas_blocks": [
+        { "block_type": "PARAGRAPH", "order_index": 0, "content_payload": { "text": "Una arquitectura desacoplada permite publicar sitios rápidos y seguros." } }
+      ]
+    },
+    {
+      "id": "doc-sample-2",
+      "slug": "guia-practica-de-quarto-en-blogs",
+      "title": "Guía práctica para compilar artículos técnicos con Quarto",
+      "summary": "Buenas prácticas para estructurar bloques de código, citas y tablas de contenido automáticas.",
+      "published_at": "2026-11-24T18:00:00Z",
+      "metadata_values": { "category": "Tutoriales", "author": "Hanna Aguilar" },
+      "canvas_blocks": [
+        { "block_type": "PARAGRAPH", "order_index": 0, "content_payload": { "text": "Quarto transforma bloques estructurados en HTML limpio y legible." } }
+      ]
+    },
+    {
+      "id": "doc-sample-3",
+      "slug": "optimizando-apis-en-ec2",
+      "title": "Despliegue limpio de APIs Python en AWS EC2 con Docker y Nginx",
+      "summary": "Configuración de proxy inverso, HTTPS y volúmenes persistentes en una sola instancia.",
+      "published_at": "2026-11-20T18:00:00Z",
+      "metadata_values": { "category": "DevOps", "author": "Hanna Aguilar" },
+      "canvas_blocks": [
+        { "block_type": "PARAGRAPH", "order_index": 0, "content_payload": { "text": "Exponer únicamente los puertos 80 y 443 reduce la superficie de ataque." } }
+      ]
+    },
+    {
+      "id": "doc-sample-4",
+      "slug": "validacion-estricta-en-pydantic-v2",
+      "title": "Validación estricta de rutas y payloads con Pydantic v2",
+      "summary": "Evita errores silenciosos y protege repositorios automatizados validando slugs antes de hacer commit.",
+      "published_at": "2026-11-16T18:00:00Z",
+      "metadata_values": { "category": "Backend", "author": "Hanna Aguilar" },
+      "canvas_blocks": [
+        { "block_type": "PARAGRAPH", "order_index": 0, "content_payload": { "text": "Los field_validator en Pydantic permiten normalizar y rechazar entradas peligrosas." } }
+      ]
+    },
+    {
+      "id": "doc-sample-5",
+      "slug": "analitica-sin-cookies-con-beacons",
+      "title": "Analítica respetuosa de la privacidad con beacons ligeros",
+      "summary": "Mide pageviews y visitantes únicos usando hashes con salt en lugar de cookies invasivas.",
+      "published_at": "2026-11-12T18:00:00Z",
+      "metadata_values": { "category": "Arquitectura", "author": "Hanna Aguilar" },
+      "canvas_blocks": [
+        { "block_type": "PARAGRAPH", "order_index": 0, "content_payload": { "text": "Un script defer de pocos kilobytes basta para medir tráfico real." } }
+      ]
+    },
+    {
+      "id": "doc-sample-6",
+      "slug": "diseno-css-puro-sin-frameworks",
+      "title": "Diseño editorial en CSS puro: variables, grid y accesibilidad",
+      "summary": "Cómo lograr interfaces limpias y responsivas sin instalar dependencias pesadas.",
+      "published_at": "2026-11-08T18:00:00Z",
+      "metadata_values": { "category": "Frontend", "author": "Hanna Aguilar" },
+      "canvas_blocks": [
+        { "block_type": "PARAGRAPH", "order_index": 0, "content_payload": { "text": "CSS Grid y custom properties cubren la gran mayoría de layouts modernos." } }
+      ]
+    }
+  ],
+  "media": []
+}

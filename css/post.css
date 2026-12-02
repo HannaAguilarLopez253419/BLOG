@@ -1,0 +1,202 @@
+:root {
+  --font-sans: 'Poppins', system-ui, -apple-system, sans-serif;
+  --primary: #7c5cf0;
+  --primary-dark: #4f32b8;
+  --text: #1b1536;
+  --text-muted: #6c6786;
+  --footer-bg: #1a0f3c;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: #cdbcf0 !important;
+  color: var(--text) !important;
+  font-family: var(--font-sans) !important;
+  line-height: 1.75;
+}
+
+/* ==================== NAV DECORADO ==================== */
+.cms-post-nav {
+  background: #ffffff;
+  max-width: 1160px;
+  margin: 24px auto 0;
+  padding: 18px 40px;
+  border-radius: 18px 18px 0 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  flex-wrap: wrap;
+  border-bottom: 1px solid #ede9fe;
+}
+
+.cms-post-brand {
+  font-size: 19px;
+  font-weight: 700;
+  color: var(--text);
+  text-decoration: none;
+}
+
+.cms-post-links {
+  display: flex;
+  gap: 24px;
+}
+
+.cms-post-links a {
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-muted);
+}
+
+.cms-post-links a.active,
+.cms-post-links a:hover {
+  color: var(--primary);
+  font-weight: 600;
+}
+
+.cms-post-cta {
+  background: linear-gradient(135deg, #6d4ae6 0%, #3b1d96 100%);
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 10px 20px;
+  border-radius: 8px;
+}
+
+/* ==================== ARTÍCULO QUARTO ==================== */
+.page-shell {
+  max-width: 1160px !important;
+  margin: 0 auto !important;
+  background: #ffffff !important;
+  border: none !important;
+  border-radius: 0 !important;
+  padding: 44px 12% 56px !important;
+  box-shadow: none !important;
+}
+
+.doc-header {
+  border-bottom: 1px solid #ede9fe !important;
+  padding-bottom: 20px !important;
+  margin-bottom: 28px !important;
+}
+
+/* Ocultar etiqueta de Quarto, Motor: Quarto e ID: ... */
+.doc-header .badge,
+.meta-row .meta-pill:first-child,
+.meta-row .meta-pill:last-child,
+.doc-footer {
+  display: none !important;
+}
+
+.doc-subtitle {
+  font-size: 2rem !important;
+  font-weight: 700 !important;
+  color: var(--text) !important;
+  font-family: var(--font-sans) !important;
+  margin-bottom: 12px !important;
+}
+
+.meta-pill {
+  background: #f3eeff !important;
+  border: 1px solid #e4dcfb !important;
+  color: var(--primary-dark) !important;
+  font-family: var(--font-sans) !important;
+  border-radius: 999px !important;
+  padding: 4px 12px !important;
+}
+
+.toc-card {
+  background: #f8f6ff !important;
+  border: 1px solid #e9e2fe !important;
+  border-left: 4px solid var(--primary) !important;
+  border-radius: 12px !important;
+  font-family: var(--font-sans) !important;
+}
+
+.toc-title {
+  color: var(--primary) !important;
+}
+
+.code-card {
+  background: #131126 !important;
+  color: #e9e7ff !important;
+  border: none !important;
+  border-radius: 14px !important;
+}
+
+.q-quote {
+  border-left: 4px solid var(--primary) !important;
+  background: #f8f6ff !important;
+  border-radius: 0 12px 12px 0 !important;
+}
+
+.q-figure img {
+  border-radius: 14px !important;
+  border: 1px solid #ede9fe !important;
+}
+
+/* ==================== FOOTER DECORADO ==================== */
+.cms-post-footer {
+  max-width: 1160px;
+  margin: 0 auto 24px;
+  background: var(--footer-bg);
+  color: #ffffff;
+  border-radius: 0 0 18px 18px;
+  padding: 32px 40px 22px;
+}
+
+.cms-post-footer-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  padding-bottom: 20px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.cms-post-footer-links {
+  display: flex;
+  gap: 18px;
+  margin-top: 8px;
+}
+
+.cms-post-footer-links a {
+  color: #cbd5e1;
+  text-decoration: none;
+  font-size: 13.5px;
+}
+
+.cms-post-footer-cta {
+  background: var(--primary);
+  color: #ffffff;
+  text-decoration: none;
+  padding: 12px 22px;
+  border-radius: 12px;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.cms-post-footer-bottom {
+  padding-top: 14px;
+  font-size: 12.5px;
+  color: #94a3b8;
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .cms-post-nav,
+  .cms-post-footer {
+    margin-left: 12px;
+    margin-right: 12px;
+    padding: 16px 20px;
+  }
+  .page-shell {
+    margin-left: 12px !important;
+    margin-right: 12px !important;
+    padding: 28px 20px 40px !important;
+  }
+}
