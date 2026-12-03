@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>bref · Quarto</title>
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            padding: 32px 16px 64px;
+            background-color: #f7f5ff;
+            color: #1f1b3a;
+            font-family: 'Poppins','Segoe UI',system-ui,sans-serif;
+            line-height: 1.75;
+        }
+        .page-shell {
+            max-width: 860px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            border: 1px solid #dce4ec;
+            border-radius: 14px;
+            padding: 40px 44px;
+            box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+        }
+        .doc-header {
+            border-bottom: 2px solid #dce4ec;
+            padding-bottom: 20px;
+            margin-bottom: 28px;
+        }
+        .badge {
+            display: inline-block;
+            background-color: #7c5cf0;
+            color: #ffffff;
+            padding: 4px 10px;
+            border-radius: 999px;
+            font-family: system-ui, -apple-system, sans-serif;
+            font-size: 0.78rem;
+            font-weight: 600;
+            letter-spacing: 0.02em;
+            margin-bottom: 12px;
+        }
+        .doc-subtitle {
+            margin: 0 0 14px;
+            font-size: 0.95rem;
+            color: #7b8a8b;
+            font-family: system-ui, -apple-system, sans-serif;
+        }
+        .meta-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+        .meta-pill {
+            background: rgba(99, 102, 241, 0.08);
+            border: 1px solid #dce4ec;
+            color: #7b8a8b;
+            padding: 3px 10px;
+            border-radius: 6px;
+            font-family: system-ui, -apple-system, sans-serif;
+            font-size: 0.8rem;
+        }
+        .toc-card {
+            background: rgba(99, 102, 241, 0.05);
+            border: 1px solid #dce4ec;
+            border-left: 4px solid #7c5cf0;
+            border-radius: 8px;
+            padding: 14px 18px;
+            margin-bottom: 28px;
+            font-family: system-ui, -apple-system, sans-serif;
+        }
+        .toc-title {
+            font-weight: 700;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: #7c5cf0;
+            margin-bottom: 8px;
+        }
+        .toc-card ul {
+            margin: 0;
+            padding-left: 18px;
+        }
+        .toc-card li {
+            margin: 4px 0;
+        }
+        .toc-card a {
+            color: #1f1b3a;
+            text-decoration: none;
+        }
+        .toc-card a:hover {
+            color: #7c5cf0;
+            text-decoration: underline;
+        }
+        .toc-level-2 { margin-left: 12px; }
+        .toc-level-3 { margin-left: 24px; }
+        .quarto-block {
+            margin-bottom: 1.25rem;
+        }
+        .code-card {
+            border-radius: 10px;
+            overflow: hidden;
+            border: 1px solid #dce4ec;
+            margin: 1.5rem 0;
+        }
+        .code-dark {
+            background: #0f172a;
+            color: #e2e8f0;
+        }
+        .code-light {
+            background: #f8fafc;
+            color: #1e293b;
+        }
+        .code-header {
+            padding: 8px 14px;
+            font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+            font-size: 0.78rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            background: rgba(148, 163, 184, 0.14);
+            border-bottom: 1px solid rgba(148, 163, 184, 0.2);
+        }
+        .code-card pre {
+            margin: 0;
+            padding: 16px;
+            overflow-x: auto;
+            font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+            font-size: 0.92rem;
+            line-height: 1.55;
+        }
+        .q-quote {
+            margin: 1.5rem 0;
+            padding: 12px 18px;
+            border-left: 4px solid #7c5cf0;
+            background: rgba(99, 102, 241, 0.05);
+            border-radius: 0 8px 8px 0;
+        }
+        .q-quote p { margin: 0; }
+        .q-quote footer {
+            margin-top: 8px;
+            font-size: 0.9rem;
+            color: #7b8a8b;
+        }
+        .q-figure {
+            margin: 1.5rem 0;
+            text-align: center;
+        }
+        .q-figure img {
+            max-width: 100%;
+            border-radius: 8px;
+            border: 1px solid #dce4ec;
+        }
+        .q-figure figcaption {
+            margin-top: 8px;
+            font-size: 0.88rem;
+            color: #7b8a8b;
+        }
+        .q-section {
+            padding-top: 12px;
+            border-top: 1px solid #dce4ec;
+        }
+        .doc-footer {
+            margin-top: 40px;
+            padding-top: 18px;
+            border-top: 1px solid #dce4ec;
+            font-family: system-ui, -apple-system, sans-serif;
+            font-size: 0.82rem;
+            color: #7b8a8b;
+        }
+        details.qmd-source {
+            margin-top: 12px;
+        }
+        details.qmd-source summary {
+            cursor: pointer;
+            color: #7c5cf0;
+            font-weight: 600;
+        }
+        details.qmd-source pre {
+            margin-top: 10px;
+            padding: 14px;
+            background: #0f172a;
+            color: #cbd5e1;
+            border-radius: 8px;
+            overflow-x: auto;
+            font-size: 0.82rem;
+        }
+        :root {
+  --q-primary: #7c5cf0;
+  --q-bg: #f7f5ff;
+  --q-text: #1f1b3a;
+  --q-font: 'Poppins','Segoe UI',system-ui,sans-serif;
+  --q-max-width: 860px;
+}
+
+    </style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/post.css" data-cms-post-css>
+</head>
+<body>
+<header class="cms-post-nav" data-cms-nav>
+  <a href="../" class="cms-post-brand">Mi Blog</a>
+  <nav class="cms-post-links" aria-label="Navegación principal">
+    <a href="https://hannaaguilarlopez253419.github.io/HannaLanding/">Landing</a>
+    <a href="../" class="active">Blog</a>
+  </nav>
+  <a href="https://hannaaguilarlopez253419.github.io/HannaLanding/" class="cms-post-cta">Ir a mi landing</a>
+</header>
+    <article class="page-shell">
+        <header class="doc-header">
+            <span class="badge">Quarto Scientific/Technical</span>
+            <p class="doc-subtitle">mi-blog-bref</p>
+            <div class="meta-row">
+                <span class="meta-pill">Motor: Quarto (flatly)</span>
+            <span class="meta-pill">Autor: hann</span>
+            <span class="meta-pill">ID: page-e26e4b21ed81</span>
+            </div>
+        </header>
+        
+            <nav class="toc-card" aria-label="Tabla de contenidos">
+                <div class="toc-title">Contenido</div>
+                <ul><li class="toc-level-2"><a href="#introducci-n">Introducción</a></li>
+<li class="toc-level-2"><a href="#desarrollo">Desarrollo</a></li>
+<li class="toc-level-2"><a href="#conclusi-n">Conclusión</a></li></ul>
+            </nav>
+        <main>
+            <h2 id="introducci-n" class="quarto-block quarto-block-0">Introducción</h2>
+        <p class="quarto-block quarto-block-1"></p>
+        <section class="q-section quarto-block quarto-block-2"><h3 id="desarrollo">Desarrollo</h3></section>
+        <blockquote class="q-quote quarto-block quarto-block-3"><p></p></blockquote>
+        <section class="q-section quarto-block quarto-block-4"><h3 id="conclusi-n">Conclusión</h3></section>
+        </main>
+        <footer class="doc-footer">
+            <div>Compilado por <strong>static_pages_generator</strong> · Motor Quarto</div>
+            <details class="qmd-source">
+                <summary>Ver fuente index.qmd generado</summary>
+                <pre>---
+title: &quot;bref&quot;
+format:
+  html:
+    theme: flatly
+    css: styles.css
+page-id: &quot;page-e26e4b21ed81&quot;
+toc: true
+author: &quot;hann&quot;
+summary: &quot;&quot;
+site_slug: &quot;mi-blog&quot;
+metrics_public_key: &quot;pk_live_47f8adfe450f40ccab7e70af46cead282ef632b95541257b&quot;
+metrics_site_slug: &quot;mi-blog&quot;
+---
+## Introducción
+
+
+
+
+---
+### Desarrollo
+
+&gt; 
+
+
+---
+### Conclusión
+</pre>
+            </details>
+        </footer>
+    </article>
+<footer class="cms-post-footer" data-cms-footer>
+  <div class="cms-post-footer-top">
+    <div>
+      <div class="cms-post-brand" style="color:#fff;">Mi Blog</div>
+      <div class="cms-post-footer-links">
+        <a href="https://hannaaguilarlopez253419.github.io/HannaLanding/">Landing</a>
+        <a href="../">Blog</a>
+      </div>
+    </div>
+    <a href="https://hannaaguilarlopez253419.github.io/HannaLanding/" class="cms-post-footer-cta">Visita mi landing →</a>
+  </div>
+  <div class="cms-post-footer-bottom">© 2026 Mi Blog</div>
+</footer>
+<script defer src="https://micmsblog.duckdns.org/v1/beacon.js" data-key="pk_live_47f8adfe450f40ccab7e70af46cead282ef632b95541257b" data-site="mi-blog"></script>
+</body>
+</html>
