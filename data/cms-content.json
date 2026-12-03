@@ -7,6 +7,72 @@
   },
   "publications": [
     {
+      "id": "doc-f8e5f14236f7",
+      "slug": "cms",
+      "title": "CMS",
+      "summary": "",
+      "canvas_blocks": [
+        {
+          "block_id": null,
+          "block_type": "HEADING",
+          "order_index": 0,
+          "content_payload": {
+            "level": 2,
+            "text": "Introducción"
+          },
+          "style_config": null
+        },
+        {
+          "block_id": null,
+          "block_type": "PARAGRAPH",
+          "order_index": 1,
+          "content_payload": {
+            "text": ""
+          },
+          "style_config": null
+        },
+        {
+          "block_id": null,
+          "block_type": "SECTION",
+          "order_index": 2,
+          "content_payload": {
+            "title": "Desarrollo",
+            "text": ""
+          },
+          "style_config": null
+        },
+        {
+          "block_id": null,
+          "block_type": "QUOTE",
+          "order_index": 3,
+          "content_payload": {
+            "text": "",
+            "author": ""
+          },
+          "style_config": null
+        },
+        {
+          "block_id": null,
+          "block_type": "SECTION",
+          "order_index": 4,
+          "content_payload": {
+            "title": "Conclusión",
+            "text": ""
+          },
+          "style_config": null
+        }
+      ],
+      "metadata_values": {
+        "theme": "litera",
+        "toc": true,
+        "author": "hann",
+        "category": "",
+        "cover_image": "https://hannaaguilarlopez253419.github.io/BLOG/img/inicio_card-13cb2087.png",
+        "tags": []
+      },
+      "published_at": "2026-12-03T00:38:58.972163+00:00"
+    },
+    {
       "id": "doc-e404d1e4859b",
       "slug": "kotlin",
       "title": "Kotlin",
@@ -110,6 +176,12 @@
     }
   ],
   "media": [
+    {
+      "id": "med-f4b8b7ca5009",
+      "filename": "inicio_card.png",
+      "public_url": "https://micmsblog.duckdns.org/uploads/inicio_card-13cb2087.png",
+      "github_path": "img/inicio_card-13cb2087.png"
+    },
     {
       "id": "med-f4100d485326",
       "filename": "Ejercicio2.jpg",
