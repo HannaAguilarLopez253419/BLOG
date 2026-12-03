@@ -7,6 +7,72 @@
   },
   "publications": [
     {
+      "id": "doc-0e96976ada72",
+      "slug": "apis",
+      "title": "Apis",
+      "summary": "conjunto de reglas y protocolos que permite que dos programas o aplicaciones se comuniquen entre sí para intercambiar datos o usar funciones sin tener que conocer cómo funciona el otro por dentro.",
+      "canvas_blocks": [
+        {
+          "block_id": null,
+          "block_type": "HEADING",
+          "order_index": 0,
+          "content_payload": {
+            "level": 2,
+            "text": "Introduccion"
+          },
+          "style_config": null
+        },
+        {
+          "block_id": null,
+          "block_type": "PARAGRAPH",
+          "order_index": 1,
+          "content_payload": {
+            "text": "Una API (interfaz de programación de aplicaciones) es un puente digital que permite que dos programas se comuniquen entre sí para compartir datos o funciones de forma segura.\nImagínala como el enchufe de la pared: no necesitas saber cómo se genera la electricidad en la central, solo conectas tu aparato siguiendo la forma estándar del enchufe y recibes energía. De igual manera, una aplicación usa una API para pedir información o servicios a otro sistema sin tener que construirlo desde cero."
+          },
+          "style_config": null
+        },
+        {
+          "block_id": null,
+          "block_type": "SECTION",
+          "order_index": 2,
+          "content_payload": {
+            "title": "Desarrollo",
+            "text": "una API funciona mediante un ciclo simple de petición y respuesta (Request / Response) a través de internet:\n1. Petición (Request): Tu código (el cliente) envía una solicitud a una URL específica (Endpoint) indicando qué quiere hacer mediante un verbo HTTP (GET para leer, POST para crear, PUT para editar, DELETE para borrar) y una llave de acceso (API Key / Token).\n2. Proceso: El servidor recibe la orden, valida tus permisos y consulta o modifica su base de datos.\n3. Respuesta (Response): El servidor te devuelve un código de estado (ej. 200 si todo salió bien, 404 si no existe, 500 si falló) junto con los datos solicitados en texto plano, casi siempre en formato JSON.\n"
+          },
+          "style_config": null
+        },
+        {
+          "block_id": null,
+          "block_type": "QUOTE",
+          "order_index": 3,
+          "content_payload": {
+            "text": "Nunca expongas tus llaves de acceso (API Keys) en el código público y programa siempre asumiendo que la API externa puede fallar o tardar en responder.",
+            "author": ""
+          },
+          "style_config": null
+        },
+        {
+          "block_id": null,
+          "block_type": "SECTION",
+          "order_index": 4,
+          "content_payload": {
+            "title": "Conclusión",
+            "text": "las APIs son el motor invisible del software moderno: permiten conectar sistemas y reutilizar funciones de forma rápida, siempre que se integren con seguridad y buen manejo de errores."
+          },
+          "style_config": null
+        }
+      ],
+      "metadata_values": {
+        "theme": "oceano",
+        "toc": true,
+        "author": "hann",
+        "category": "",
+        "cover_image": "",
+        "tags": []
+      },
+      "published_at": "2026-12-03T19:16:55.022051+00:00"
+    },
+    {
       "id": "doc-18758e1bb063",
       "slug": "bref",
       "title": "bref",
