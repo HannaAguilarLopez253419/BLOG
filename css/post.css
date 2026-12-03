@@ -16,6 +16,53 @@ body {
   line-height: 1.75;
 }
 
+/* Paletas reales seleccionables desde Plantillas */
+body[data-cms-theme="oceano"] {
+  --primary: #2563eb;
+  --primary-dark: #1d4ed8;
+  --text: #0f172a;
+  --text-muted: #475569;
+  --footer-bg: #0f172a;
+  background: #bfdbfe !important;
+}
+
+body[data-cms-theme="editorial"] {
+  --primary: #d97706;
+  --primary-dark: #b45309;
+  --text: #292524;
+  --text-muted: #57534e;
+  --footer-bg: #292524;
+  background: #fde68a !important;
+}
+
+body[data-cms-theme="nocturno"] {
+  --primary: #a78bfa;
+  --primary-dark: #7c3aed;
+  --text: #f3f0ff;
+  --text-muted: #a9a2c4;
+  --footer-bg: #0b0914;
+  background: #11101d !important;
+}
+
+body[data-cms-theme="nocturno"] .cms-post-nav,
+body[data-cms-theme="nocturno"] main.content,
+body[data-cms-theme="nocturno"] #quarto-content {
+  background: #1b192b !important;
+  color: #f3f0ff !important;
+  border-color: #2e2a45 !important;
+}
+
+body[data-cms-theme="nocturno"] .cms-post-brand,
+body[data-cms-theme="nocturno"] main.content h1,
+body[data-cms-theme="nocturno"] main.content h2,
+body[data-cms-theme="nocturno"] main.content h3 {
+  color: #f3f0ff !important;
+}
+
+body[data-cms-theme="nocturno"] .cms-post-links a {
+  color: #c4b5fd;
+}
+
 /* ==================== NAV DECORADO ==================== */
 .cms-post-nav {
   background: #ffffff;
