@@ -304,7 +304,7 @@
     var isDemo = params.get('demo') === '1';
     var url = isDemo ? 'data/cms-content.sample.json' : cfg.CONTENT_URL || 'data/cms-content.json';
 
-    fetch(url)
+    fetch(url, { cache: 'no-store' })
       .then(function (res) {
         if (res.status === 404) {
           return { publications: [] };
