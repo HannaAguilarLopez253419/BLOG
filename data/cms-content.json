@@ -7,6 +7,72 @@
   },
   "publications": [
     {
+      "id": "doc-62aace9165e1",
+      "slug": "ejemplo",
+      "title": "ejemplo",
+      "summary": "bienvenidos a mi pagina web ",
+      "canvas_blocks": [
+        {
+          "block_id": null,
+          "block_type": "HEADING",
+          "order_index": 0,
+          "content_payload": {
+            "level": 2,
+            "text": "Introducción"
+          },
+          "style_config": null
+        },
+        {
+          "block_id": null,
+          "block_type": "PARAGRAPH",
+          "order_index": 1,
+          "content_payload": {
+            "text": "En esta pagina encontraras todo mis blogs "
+          },
+          "style_config": null
+        },
+        {
+          "block_id": null,
+          "block_type": "SECTION",
+          "order_index": 2,
+          "content_payload": {
+            "title": "Desarrollo",
+            "text": "Empecemos "
+          },
+          "style_config": null
+        },
+        {
+          "block_id": null,
+          "block_type": "QUOTE",
+          "order_index": 3,
+          "content_payload": {
+            "text": "si puedes imaginarlo puedes programarlo",
+            "author": ""
+          },
+          "style_config": null
+        },
+        {
+          "block_id": null,
+          "block_type": "SECTION",
+          "order_index": 4,
+          "content_payload": {
+            "title": "Conclusión",
+            "text": "Pequeño ejemplo de como funciona mi cms en la parte del admin "
+          },
+          "style_config": null
+        }
+      ],
+      "metadata_values": {
+        "theme": "oceano",
+        "toc": true,
+        "author": "hann",
+        "category": "",
+        "cover_image": "",
+        "tags": []
+      },
+      "published_at": "2026-12-05T04:14:59.220366+00:00"
+    },
+    {
       "id": "doc-0e96976ada72",
       "slug": "apis",
       "title": "Apis",
